@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="132" viewBox="0 0 440 132" fill="none">
+  <rect x="0.5" y="0.5" width="439" height="131" rx="6" fill="#121111" stroke="#2c2828"/>
+  <rect x="0" y="18" width="3" height="96" fill="#b81d24"/>
+  <text x="24" y="42" fill="#dcd7ba" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="0.3">canvas-tracker</text>
+  <text x="414" y="42" fill="#b81d24" font-family="serif" font-size="18" text-anchor="end" opacity="0.85">弐</text>
+  <text x="24" y="72" fill="#a8a396" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5">Something to keep track of my grades — live What-If &amp; QPA ledger</text>
+  <line x1="24" y1="92" x2="416" y2="92" stroke="#242121" stroke-width="1"/>
+  <text x="24" y="112" fill="#7c877c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Python · Canvas REST API · Static UI</text>
+</svg>
