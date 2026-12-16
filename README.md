@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dummkopfss/daily-chronicle">
-    <img src="./assets/daily-chronicle.svg" width="49%" alt="daily-chronicle">
-  </a>
-  <a href="https://github.com/Dummkopfss/canvas-tracker">
-    <img src="./assets/canvas-tracker.svg" width="49%" alt="canvas-tracker">
-  </a>
+  <a href="https://github.com/Dummkopfss/daily-chronicle"><img src="./assets/daily-chronicle.svg" width="49%" alt="daily-chronicle"></a>
+  <a href="https://github.com/Dummkopfss/canvas-tracker"><img src="./assets/canvas-tracker.svg" width="49%" alt="canvas-tracker"></a>
 </p>
